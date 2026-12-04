@@ -1,4 +1,4 @@
-FROM dalibo/buildpack:bullseye
+FROM ghcr.io/dalibo/buildpack:bullseye
 
 RUN set -ex; \
     apt-get update -y; \
