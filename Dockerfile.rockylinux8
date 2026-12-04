@@ -1,4 +1,4 @@
-FROM dalibo/buildpack:rockylinux8
+FROM ghcr.io/dalibo/buildpack:rockylinux8
 
 RUN set -ex; \
     yum -q -y --disablerepo='pgdg*' install \

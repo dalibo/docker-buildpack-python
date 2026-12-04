@@ -1,4 +1,4 @@
-FROM dalibo/buildpack:trixie
+FROM ghcr.io/dalibo/buildpack:trixie
 
 RUN set -ex; \
     apt-get update -y; \

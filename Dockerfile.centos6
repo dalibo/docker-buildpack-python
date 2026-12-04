@@ -1,4 +1,4 @@
-FROM dalibo/buildpack:centos6
+FROM ghcr.io/dalibo/buildpack:centos6
 
 ADD pip26-install /usr/local/bin
 
