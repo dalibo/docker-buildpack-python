@@ -9,6 +9,7 @@ Buildpack image for development for Python PostgreSQL tools :
 
 ## Tags
 
+- `resolute` with Python 3.14.
 - `rockylinux10` with Python 3.13.
 - `trixie` with Python 3.13.
 - `bookworm` with Python 3.10.
